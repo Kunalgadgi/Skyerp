@@ -2,7 +2,7 @@ app_name = "skyerp"
 app_title = "SkyERP"
 app_publisher = "SKYDOT"
 app_description = "Whitelabel ERPNEXT"
-app_email = "roshnisompura0@gmail.com"
+app_email = "gadgikunal202@gmail.com"
 app_license = "mit"
 
 
