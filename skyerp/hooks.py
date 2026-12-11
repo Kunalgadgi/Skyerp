@@ -13,5 +13,6 @@ app_include_css = [
 app_include_js = [
 	"/assets/skyerp/js/doctype_navigation.js?v=9",
 	"/assets/skyerp/js/hide_grid_gear.js?v=1",
+	"/assets/skyerp/js/print_button.js?v=1",
 ]
 
