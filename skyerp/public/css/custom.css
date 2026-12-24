@@ -1,3 +1,7 @@
 .sidebar-item-label.header-subtitle {
     display: none !important;
 }
+
+.ui-doctype-navigation {
+    display: none !important;
+}
